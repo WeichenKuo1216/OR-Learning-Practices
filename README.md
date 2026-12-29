@@ -8,4 +8,4 @@ I will do each of the following:
 4. Integer L-shape method
 5. CVaR
 6. Stochastic dual dynamic programming (SDDP) algorithm
-7. SDDiP algorithm
+7. SDDi(integer)P algorithm
