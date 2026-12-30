@@ -13,7 +13,7 @@ Next up:
 4. L-shape method implementation
 5. Integer L-shaped method
    * Learning Materials: (original paper) Laporte, G., & Louveaux, F. V. (1993). The integer L-shaped method for stochastic integer programs with complete recourse. Operations Research Letters, 13(3), 133–142. https://doi.org/10.1016/0167-6377(93)90002-X
-   * Learning Materials: (recent enhancement) Angulo, G., Ahmed, S., & Dey, S. S. (2016). Improving the integer L-shaped method. INFORMS Journal on Computing, 28(3), 483–499. https://doi.org/10.1287/ijoc.2016.0695
+   * Learning Materials: Angulo, G., Ahmed, S., & Dey, S. S. (2016). Improving the integer L-shaped method. INFORMS Journal on Computing, 28(3), 483–499. https://doi.org/10.1287/ijoc.2016.0695
    
 
 Reference:
