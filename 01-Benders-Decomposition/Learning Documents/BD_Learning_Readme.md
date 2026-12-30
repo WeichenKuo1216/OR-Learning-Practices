@@ -1,4 +1,6 @@
-This folder is for me to track learning progress and storing reviews.
+This folder is for me to track learning progress and store reviews.
+
+Benders -> (uncartainty) -> L-shaped -> (integer sub problem) -> integer L-shaped
 
 Done:
 1. Basic BD algorithm
