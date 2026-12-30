@@ -5,8 +5,10 @@ Done:
 
 Next up:
 1. More about BD, i.e., what the classic BD cannot do, and what other methods are introduced to fix that.
-   I will continue reading the EJOR survey paper (Ragheb et al., 2017, see reference 1).
-2. Try BD on stochastic programming problems (2-stage...).
+   I will continue reading the EJOR survey paper (Ragheb et al., 2017, see reference 1). (12/30)
+2. Try BD on stochastic programming problems (2-stage...). (12/31)
+3. L-shape method
+4. L-shape method implementation
 
 
 Reference:
