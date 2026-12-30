@@ -1,6 +1,6 @@
 This folder is for me to track learning progress and store reviews.
 
-Benders -> (uncartainty) -> L-shaped -> (integer sub problem) -> integer L-shaped
+Benders -> (uncartainty) -> L-shaped -> (integer sub problem) -> integer L-shaped (Saw this on Penghui Guo (https://or.stackexchange.com/users/8718/penghui-guo), Understanding the L-shaped-method and the different variants of it, URL (version: 2023-10-26): https://or.stackexchange.com/q/11164)
 
 Done:
 1. Basic BD algorithm
