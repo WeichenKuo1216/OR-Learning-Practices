@@ -22,6 +22,7 @@ Next up:
 
 2. L-shape method (Extension of BD method: BD for stochastic programming problems. (1/1))
    * Learning Materials: Benders Decomposition for Solving Two-stage Stochastic Optimization Models (Slides: https://web.archive.org/web/20220730224934/https://www.ima.umn.edu/2015-2016/ND8.1-12.16/25378) (Video: https://cdnapisec.kaltura.com/index.php/extwidget/preview/partner_id/1369852/uiconf_id/42156071/entry_id/0_vbur76bm/embed/dynamic)
+   * Learning Materials: R. M. Van Slyke and Roger Wets. (1969). L-Shaped Linear Programs with Applications to Optimal Control and Stochastic Programming. SIAM Journal on Applied Mathematics, Vol. 17, Iss. 4, pages 638-663, https://doi.org/10.1137/0117061.
    * A Python lib: https://benders.dev/latest/tutorials/lshaped.html
 4. L-shaped method implementation
 5. Integer L-shaped method
